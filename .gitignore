@@ -1,0 +1,20 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# PostgreSQL
+*.log
+
+# Tableau temporary files
+~$*.twb
+~$*.twbx
+
+# VS Code
+.vscode/
+
+# Python (if added later)
+__pycache__/
+*.pyc
+.env
+
+
