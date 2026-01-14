@@ -36,7 +36,7 @@ The focus is on moving beyond simple request counts to highlight:
 A Tableau dashboard was built to visualize insights and support data-driven operational and policy decisions.
 
 **Preview:**  
-![Dashboard Preview](tableau/dashboard_screenshot.png)
+![Dashboard Preview](tableau/Dashboard.png)
 
 📁 Tableau file: `tableau/toronto_311_dashboard.twbx`
 
