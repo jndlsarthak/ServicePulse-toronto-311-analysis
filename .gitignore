@@ -12,7 +12,7 @@ Thumbs.db
 # VS Code
 .vscode/
 
-# Python (if added later)
+# Python 
 __pycache__/
 *.pyc
 .env
