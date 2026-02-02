@@ -1,4 +1,4 @@
-# Toronto 311 Service Requests Analysis (2025)
+# ServicePulse - Toronto 311 Service Requests Analysis (2025)
 
 ## 📌 Project Overview
 This project analyzes Toronto’s 311 service request data from 2025 to uncover patterns in civic service demand, identify persistent city issues, and evaluate operational efficiency across divisions and wards.
